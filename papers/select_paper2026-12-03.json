@@ -1,0 +1,101 @@
+[
+  {
+    "date": "2026-12-03",
+    "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+    "authors": "Igor Konnov",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.06013v1",
+    "source": "arXiv",
+    "abstract": "In 2026, frontier AI tools have adopted the TLA+ trifecta (TLC, Apalache, and TLAPS) for protocol verification, alongside Lean 4. As LLMs rely on the verdicts of model checkers and proof assistants to guide specification and verification, these formal verification tools must themselves be as free of bugs as possible. Until recently, soundness and completeness issues in these tools were mostly found by human experts. A bug in a verification tool has two consequences: (1) a false negative may misguide AI-driven proof search, and, more importantly, (2) a false positive may give designers false confidence in a protocol, which an attacker's AI tool can exploit. We present FuzzTLA -- a framework for systematic, hardened testing of the two TLA+ model checkers, TLC and Apalache. Following differential testing, we run both checkers on generated inputs and cross-check their results; for features unsupported by Apalache, we compare single-worker TLC against multi-worker TLC. Test generation combines property-based, mutation, and metamorphic testing with random graph generation. Running the framework in August-December 2026, while building it, we found 110 issues, including 4 parsing bugs in SANY (one regression), 4 defects causing incorrect verdicts in TLC (one a race condition), 17 in Apalache, 21 issues in Manyan (one causing incorrect verdicts), 2 issues in the Java overrides of the TLA+ Community Modules, and 9 performance issues. This work would not have been feasible for a single researcher in several months without frontier AI tools. We report how we used Anthropic Claude Code, OpenAI Codex, and Moonshot Kimi to develop the framework and triage the findings.",
+    "title_zh": "谁来检查模型检查器：TLA+工具的强化测试",
+    "abstract_zh": "2026年，前沿人工智能工具已采用TLA+三件套（TLC、Apalache和TLAPS）进行协议验证，并结合Lean 4。由于大型语言模型(LLMs)依赖模型检查器和证明助手的判断来指导规范和验证，这些形式验证工具本身必须尽可能无缺陷。直到最近，这些工具中的完整性和健全性问题主要由人类专家发现。验证工具中的缺陷会导致两个后果：(1)假阴性可能误导AI驱动的证明搜索，更重要的是，2)假阳性可能使设计者对协议产生虚假信心，而攻击者的AI工具可以利用这一点。我们提出了FuzzTLA——一个用于对TLA+的两个模型检查器TLC和Apalache进行系统性、强化的测试框架。遵循差异测试方法，我们在生成的输入上运行这两个检查器并交叉检查它们的结果；对于Apalache不支持的功能，我们比较单工作进程TLC与多工作进程TLC。测试生成结合了基于属性、变异和形态测试的方法，并使用随机图生成。在2026年8月至12月构建框架期间运行该框架时，我们发现了110个问题，包括SANY中的4个解析错误（1个回归问题），TLC中导致错误判断的4个缺陷（1个是竞争条件），Apalache中的17个问题，Manyan中的21个问题（1个导致错误判断），TLA+社区模块的Java覆盖层中的2个问题，以及9个性能问题。如果没有前沿AI工具，这项工作单靠一名研究员在几个月内是不可能完成的。我们报告了如何使用Anthropic Claude Code、OpenAI Codex和Moonshot Kimi来开发该框架并对发现的问题进行分类。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Arrayset Revisited",
+    "authors": "David Hardin",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.05746v1",
+    "source": "arXiv",
+    "abstract": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language. We also see potential for Rust as a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR). In this paper, we revisit an array-backed set (technically, a multiset) data structure, suitable for hardware implementation and previously implemented using a number of formal and semi-formal tools. We describe a revised implementation of the RAR arrayset, which has allowed us to prove full functional correctness for arbitrary-sized backing arrays in ACL2. We compare and contrast the ACL2 formalization to that accomplished in Verus, an SMT-based verification tool employing requires/ensures annotations. Verus is used in various development efforts at Amazon Web Services, and has been integrated into the INSPECTA Model-Based Systems Engineering toolchain for the DARPA PROVERS program. On the PROVERS effort, we have adopted a hybrid approach, in which Verus establishes basic correctness properties, and an interactive theorem prover such as ACL2 is employed as needed to discharge more difficult theorems. We also report on progress toward hardware synthesis capability for the INSPECTA toolchain, allowing engineers to allocate verified system functionality to either hardware or software, and to revisit those allocations as differing product variants are developed from the same basic system model.",
+    "title_zh": "数组集再探",
+    "abstract_zh": "Rust作为一种现代、类型安全、内存安全且可形式化分析的编程语言，已经获得了显著的流行度。我们还看到了Rust作为高级综合(HLS)语言的潜力，可以为关键系统提供硬件/软件共同保证，并为此目的设计了一个受Russinoff的受限算法C(RAC)启发的Rust子集，我们将其形象地命名为受限算法Rust(RAR)。在本文中，我们重新审视了一种基于数组的集合(技术上称为多重集)数据结构，该结构适合硬件实现，并已使用多种形式化和半形式化工具实现。我们描述了RAR arrayset的修订实现，这使我们能够在ACL2中为任意大小的支持数组证明完全的功能正确性。我们将ACL2的形式化与在Verus中完成的形式化进行了比较和对比，Verus是一种基于SMT的验证工具，采用requires/ensures注解。Verus在Amazon Web Services的 various开发工作中被使用，并已集成到DARPA PROVERS项目的INSPECTA基于模型的系统工程工具链中。在PROVERS项目中，我们采用了一种混合方法，其中Verus建立基本的正确性属性，而交互式定理证明器(如ACL2)则被用来证明更困难的定理。我们还报告了INSPECTA工具链硬件合成能力的进展，使工程师能够将已验证的系统功能分配给硬件或软件，并在从同一基本系统模型开发不同的产品变体时重新考虑这些分配。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "A Formal Verification Approach for Mitigating Neural Network Approximations of ACAS-Xu",
+    "authors": "Martin Boniol, Julien Brunel, Jean-Baptiste Chaudron, Christophe Garion, Xavier Thirioux",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.05530v1",
+    "source": "arXiv",
+    "abstract": "Ensuring air traffic safety relies on highly sophisticated collision avoidance systems. This work focuses on ACAS-Xu, a system designed for unmanned aircraft collision avoidance. Its decision logic is implemented through Look-Up Tables (LUTs) generated from Markov Decision Processes (MDP), whose large size poses challenges for UAV deployment. Recent studies have proposed Neural Networks (NNs) as lightweight approximations of these tables, yet understanding their limitations and unsafe behaviors remains an open problem. In this work, we first provide a detailed analysis and clarification of ACAS-Xu's operational behavior, addressing ambiguities in existing literature. Then, we introduce a framework for identifying and characterizing weaknesses in NN-based approximations of ACAS-Xu. The method relies on a structured behavioral specification (covering nominal, single-intruder, and multi-intruder scenarios) to detect regions where the NN deviate from the certified logic. This analysis enables the systematic localization of unsafe regions and supports the construction of an efficient reduced Safety Net, ensuring robust advisory generation even in complex encounter conditions.",
+    "title_zh": "一种用于减轻ACAS-Xu神经网络近似形式化验证方法",
+    "abstract_zh": "确保空中交通安全依赖于高度精密的碰撞避免系统。本研究聚焦于ACAS-Xu，这是一个专为无人驾驶航空器设计的碰撞避免系统。其决策逻辑通过马尔可夫决策过程(MDP)生成的查找表(LUTs)实现，而这些表的大尺寸对UAV部署构成了挑战。最近的研究提出使用神经网络(NNs)作为这些表的轻量级近似方法，然而理解其局限性和不安全行为仍然是一个开放性问题。在本研究中，我们首先提供了对ACAS-Xu操作行为的详细分析和澄清，解决了现有文献中的模糊之处。然后，我们引入了一个用于识别和表征基于神经网络的ACAS-Xu近似方法弱点的框架。该方法依赖于结构化的行为规范(涵盖正常情况、单入侵者和多入侵者场景)来检测神经网络偏离认证逻辑的区域。这种分析能够系统地定位不安全区域，并支持构建高效的安全网，即使在复杂的遭遇条件下也能确保稳健的告警生成。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "authors": "Simran Kaur, Evan Becker, Benjamin Bowman, Aditya Golatkar, Alessandro Achille, Wei Xia, Stefano Soatto",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.04978v1",
+    "source": "arXiv",
+    "abstract": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output tokens, scales with the size of an in-context curriculum and depends on its composition. Our testbed is iterative Trainium kernel generation, using a formal verifier on Rust representations and fixed acceptance checks. Across held-out targets, task-relevant curricula exhibit an approximate power law between curriculum size and log-speedup over the measured range, and outperform generic verified code. According to the theory of stochastic dynamical systems, the power-law exponent provides an empirical estimate of the growth rate of algorithmic mutual information between curriculum and target task as the curriculum grows. Curated curricula reach about a 2.9x output-token speedup over no curriculum; the lowest measured solve cost is 52% lower, including curriculum prefill. To select examples before running the search, we evaluate a score based on how they change the likelihood of the unfinished target program, which strongly predicts downstream speedup. Curriculum also improves solve rates for weaker agents and yields faster executable kernels at a fixed search budget.",
+    "title_zh": "验证性Trainium内核生成的代理内存扩展定律",
+    "abstract_zh": "尽管编码功能强大，但它们倾向于产生大量代码工件，这导致了信任度和可靠性的缺失。形式化验证方法通过强制要求代理的代码满足一组预定的\"契约\"来缓解这一问题，其中代码必须通过正确性证明检查才能被接受。在极限情况下，任何完全支持的语言模型在时间不受限制的情况下都能产生经过验证的解决方案。因此，在验证环境中，解决方案时间(time-to-solution)是区分代理质量的主要指标。我们研究了这种以输出token度量的搜索成本如何随上下文课程(in-context curriculum)的规模变化，以及它如何依赖于课程的组成。我们的测试平台是迭代式Trainium内核生成，使用Rust表示上的形式化验证器和固定的接受检查。在保留的目标中，与任务相关的课程在课程规模和对数加速比之间表现出近似幂律关系，并且优于通用验证代码。根据随机动力系统理论，幂律指数为课程规模增长时课程与目标任务之间的算法互信息增长率提供了经验估计。精心策划的课程比无课程情况实现了约2.9倍的输出token加速；包括课程预填充在内的最低测量解决成本降低了52%。为了在运行搜索前选择示例，我们评估了一个基于它们如何改变未完成目标程序可能性的分数，该分数能很好地预测下游加速比。课程还提高了较弱代理的解决率，并在固定搜索预算下产生更快的可执行内核。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "TensorLean: Formal Verification of Production GPU Kernels",
+    "authors": "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.05654v1",
+    "source": "arXiv",
+    "abstract": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model to compute PTX memory updates and proves their functional correctness against the specification over reals with SMT solvers. Finally, TensorLean extends the correctness guarantee to the kernel's actual floating-point PTX via inductive round-off bound inference. For scalability, TensorLean further automatically infers tile-loop invariants and decomposes proof goals via user-provided assertion hints. We mechanize the PTX semantics and soundness proofs in Lean 4 and evaluate TensorLean on 2,078 kernel instances covering all 143 kernels in FlashAttention-2, -3, and -4, DeepSeek DeepGEMM, and LinkedIn Liger Kernel. It proves 1,180 instances correct and uncovers 66 unique, previously unknown correctness bugs in 888 of the remaining instances, all reported to developers.",
+    "title_zh": "TensorLean：生产GPU内核的形式化验证",
+    "abstract_zh": "GPU内核是现代AI的计算核心，然而一个正确性错误可能会悄无声息地损坏前沿模型和机器学习框架，使训练和推理面临风险。形式验证承诺在所有输入、启动配置和调度下保证正确性，但它从未应用于生产GPU内核。我们提出了TensorLean，这是第一个能够形式化验证生产GPU内核的框架。为减少手动工作量，TensorLean验证内核编译后的PTX代码，针对可跨内核及其数千个实例共享的张量级规范。给定内核的PTX代码，TensorLean构建一个基于形式化PTX语义的符号化happens-before图，在一次运行中捕获所有有效输入、启动配置和并发调度。在该图上，它首先验证数据竞争自由和终止性，从而将并发执行简化为有限的顺序执行。然后，它使用推/拉模型计算PTX内存更新，并通过SMT求解器在实数范围内证明其功能正确性。最后，TensorLean通过归纳舍入边界推断将正确性保证扩展到内核的实际浮点PTX代码。为提高可扩展性，TensorLean进一步自动推断tile循环不变量，并通过用户提供的断言提示分解证明目标。我们在Lean 4中形式化了PTX语义和健全性证明，并在FlashAttention-2、-3、-4，DeepSeek DeepGEMM和LinkedIn Liger Kernel的所有143个内核的2,078个内核实例上评估了TensorLean。它证明了1,180个实例的正确性，并在剩余的888个实例中发现了66个独特的先前未知的正确性错误，所有错误均已报告给开发人员。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "HARP: Rethinking ATPG-Augmented On-Chip Random Patterns to Enhance Test Efficiency",
+    "authors": "Md Rezoan Ferdous, Aritra Dasgupta, Sudipta Paria, Swarup Bhunia",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.04797v1",
+    "source": "arXiv",
+    "abstract": "Increasing design complexity, coupled with the emerging trend of chiplet-based heterogeneous 3D integration, necessitates substantial improvements in test efficiency in terms of the number of ATPG patterns and/or test cycles. While test cost has been a major driver behind this, 3D integration with high I/O density may also benefit from reduced external pattern application. In this paper, we present \\STAR, a hybrid test generation framework that addresses the above issue by using ATPG-augmented on-chip random patterns to achieve a significant reduction in ATPG pattern count as well as overall test cycles at equivalent fault coverage compared to the same hybrid flow with fully pseudo-random patterns. Each pattern takes its primary-input bits from ATPG and its state bits from an on-chip pseudo-random number generator (PRNG), and is applied without a per-pattern scan load or unload. We show that the insertion of appropriate Design-for-Test (DFT) logic, e.g., test points, can further enhance test efficiency. We specifically note that DFT-enabled ATPG-augmented random patterns alone can provide considerably high structural coverage (avg. $\\sim$89\\%), leaving a small subset of random-resistant faults to be covered by structural ATPG. We have implemented \\STAR~as a standalone tool integrated into a commercial test automation tool flow. Experimental analysis on open-source benchmarks, including four AI accelerators, shows promising results with 33\\% improvement on average in ATPG test patterns and an average of 27\\% reduction in test cycles.",
+    "title_zh": "HARP：重新思考ATPG增强的片上随机模式以提高测试效率",
+    "abstract_zh": "日益增加的设计复杂性，结合基于芯片的异构3D集成的新兴趋势，迫切需要在ATPG模式数量和/或测试周期方面大幅提高测试效率。虽然测试成本一直是推动这一改进的主要因素，但具有高I/O密度的3D集成也可能从减少外部模式应用中受益。在本文中，我们提出了\\STAR，这是一种混合测试生成框架，它通过使用ATPG增强的片上随机模式来解决上述问题，与完全使用伪随机模式的相同混合流程相比，在等效的故障覆盖率下，显著减少了ATPG模式数量和整体测试周期。每个模式的主要输入位来自ATPG，其状态位来自片上伪随机数生成器(PRNG)，并且在应用时无需每个模式的扫描加载或卸载。我们表明，插入适当的可测试性设计(DFT)逻辑，例如测试点，可以进一步提高测试效率。我们特别注意到，仅DFT启用的ATPG增强随机模式就可以提供相当高的结构覆盖率(平均约89%)，只需让结构ATPG覆盖一小部分随机抗性故障。我们已经将\\STAR实现为一个集成到商业测试自动化工具流程中的独立工具。对开源基准(包括四个AI加速器)的实验分析显示出有希望的结果，ATPG测试模式平均提高了33%，测试周期平均减少了27%。"
+  },
+  {
+    "date": "2026-12-3",
+    "title": "Efficient and Reliable On-Premise Language Models-Based SVA Generation using Typed Guarded Transition Systems",
+    "authors": "Javier Romero, María Soledad Escolar Díaz, Jesús Barba Romero, Fernando Rincón, Julián Caba, Melisa Kuzman",
+    "publish": "2026 41st Conference on Design of Circuits and Integrated Systems (DCIS)",
+    "url": "https://doi.org/10.1109/dcis71832.2026.11813404",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于类型化受保护转换系统的本地语言模型高效可靠的SVA生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-3",
+    "title": "HUBsim: A Lightweight C++ Library for HUB-FP Simulation and Testbench Generation",
+    "authors": "Alejandro Fuster-López, Javier Hormigo",
+    "publish": "2026 41st Conference on Design of Circuits and Integrated Systems (DCIS)",
+    "url": "https://doi.org/10.1109/dcis71832.2026.11813426",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "HUBsim：一个用于HUB-FP仿真和测试台生成的轻量级C++库",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-3",
+    "title": "Microvolt-Step Stimulus Generation System for Low-Cost ADC Characterization",
+    "authors": "Matilde M. S. Augusto, Henrique A. Pocinho, Miguel D'Avó Luís, Tiago H. Moita, Marcelino B. Dos Santos, Fábio Passos",
+    "publish": "2026 41st Conference on Design of Circuits and Integrated Systems (DCIS)",
+    "url": "https://doi.org/10.1109/dcis71832.2026.11813403",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "用于低成本ADC特性分析的微伏级步进刺激信号生成系统",
+    "abstract_zh": "None"
+  }
+]
