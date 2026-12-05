@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-4",
+    "title": "VibeTesting: An Agentic AI Framework for Automated Test Case Generation",
+    "authors": "Daniel Egiant Sitanggang, Yani Widyani",
+    "publish": "2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+    "url": "https://doi.org/10.1109/icaicta72237.2026.11811741",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "VibeTesting：一种用于自动化测试用例生成的智能体AI框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-4",
+    "title": "A Verilator-Based Framework for End-to-End Validation and Software Integration of Post-Quantum Cryptographic Accelerators",
+    "authors": "Matteo Giannini, Stefano Di Matteo, Sergio Saponara, Cinzia Bernardeschi",
+    "publish": "2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+    "url": "https://doi.org/10.1109/etecom71863.2026.11811315",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于Verilator的后量子密码加速器端到端验证与软件集成框架",
+    "abstract_zh": "None"
+  }
+]
