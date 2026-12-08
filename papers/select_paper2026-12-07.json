@@ -1,0 +1,57 @@
+[
+  {
+    "date": "2026-12-07",
+    "title": "Frustrated Pseudorandomness: Fast Generation of Bit Sequences with Improved Statistical Properties Using Reversed-Output Galois LFSR Pairs and Sparse Stochastic Clock Perturbations",
+    "authors": "Mario Stipčević",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.10831v1",
+    "source": "arXiv",
+    "abstract": "Random numbers are widely used in science and technology and have gained increasing importance in neural networks, AI training, and cybersecurity. Their fast, hardware-efficient, and reliable on-chip generation remains a challenge. We investigate whether sparse physical randomness can improve wide parallel pseudorandom outputs. Our architecture combines two Galois linear-feedback shift registers (LFSRs) through reversed-index XOR pairing, optionally supplemented by stochastic clock perturbations. We examine 107/109-stage and 809/811-stage pairs producing 104-bit and 800-bit output words respectively. Direct parallel readout from single LFSRs failed almost all NIST STS tests, deterministic reversed-XOR pairing reduced these failures to 25/180 and 12/180 for the short and long generators, respectively, with FFT and Maurer Universal remaining the most challenging tests. Random acceleration of one register further reduced them to 1/180 and 5/180, while for randomized clocking of both registers the two investigated generators passed all NIST tests. The investigated architecture offers hardware-efficient generation of wide pseudorandom words, with potential applications in stochastic computing. Results demonstrate improved finite-sample statistical properties without implying full-rate physical entropy generation or cryptographic security.",
+    "title_zh": "受挫的伪随机性：使用反向输出Galois LFSR对和稀疏随机时钟扰动改进统计特性的快速比特序列生成",
+    "abstract_zh": "随机数在科学技术领域得到广泛应用，并在神经网络、人工智能训练和网络安全方面日益重要。其快速、硬件高效且可靠的片上生成仍然是一个挑战。我们研究了稀疏物理随机性是否能提高宽并行伪随机输出。我们的架构通过反向索引XOR配对组合两个Galois线性反馈移位寄存器(LFSR)，并可选择性地补充随机时钟扰动。我们研究了产生104位和800位输出字的107/109级和809/811级对。直接从单个LFSR进行并行读取几乎无法通过所有NIST STS测试，确定性反向XOR配将这些失败减少到短生成器和长生成器分别为25/180和12/180，其中FFT和Maurer Universal测试仍然是最具挑战性的测试。对一个寄存器进行随机加速进一步将这些失败减少到1/180和5/180，而当对两个寄存器进行随机时钟控制时，所研究的两个生成器通过了所有NIST测试。所研究的架构提供了宽伪随机字的硬件高效生成，在随机计算方面具有潜在应用。结果表明改进了有限样本的统计特性，并不意味着全速率物理熵生成或密码安全性。"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+    "authors": "Wenbin Che, Hongce Zhang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.10971v1",
+    "source": "arXiv",
+    "abstract": "Assertion-based verification (ABV) is widely used to verify the intended behavior of hardware designs. However, writing high-quality SystemVerilog Assertions (SVAs) remains labor-intensive and requires expertise in RTL semantics, temporal reasoning, and formal verification. Existing LLM-based methods typically rely on one-shot generation or local repair, often producing assertions that are syntactically valid and formally provable but remain vacuous, exhibit weak connections to the design, or contribute little to coverage improvement. We present EvoSVA, a skill-learning multi-agent framework for evolutionary SVA generation. EvoSVA decomposes RTL specifications into verification obligations, generates diverse candidate assertion sets, evaluates them using syntax checking, formal verification, and coverage feedback, and promotes the most effective candidate across evolutionary rounds. It further distills promoted, failed, and non-promoted trajectories into reusable skills that guide subsequent generation. Experiments on multiple real-world designs demonstrate that EvoSVA achieves high syntactic validity and proof success rates while attaining extensive verification coverage. Code is available at https://github.com/WBChe/EvoSVA.",
+    "title_zh": "EvoSVA：通过从验证轨迹中学习技能进行进化SVA生成",
+    "abstract_zh": "基于断言的验证(ABV)被广泛用于验证硬件设计的预期行为。然而，编写高质量的SystemVerilog断言(SVA)仍然劳动密集，并需要RTL语义、时序推理和形式验证方面的专业知识。现有的基于大型语言模型(LLM)的方法通常依赖一次性生成或局部修复，常常产生语法有效且可形式证明但仍然空洞、与设计关联弱或对覆盖率提升贡献小的断言。我们提出了EvoSVA，一种用于进化SVA生成的技能学习多智能体框架。EvoSVA将RTL规范分解为验证义务，生成多样化的候选断言集，使用语法检查、形式验证和覆盖率反馈对其进行评估，并在进化轮次中推广最有效的候选。它进一步将推广、失败和非推广的轨迹提炼为可重用的技能，以指导后续生成。在多个实际设计上的实验表明，EvoSVA实现了高语法有效性和证明成功率，同时获得了广泛的验证覆盖率。代码可在https://github.com/WBChe/EvoSVA获取。"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "Processor Fault Analysis of Individual cores on a Complex SoC",
+    "authors": "Garrett Smith, Brigham Morgan, Michael Wirthlin",
+    "publish": "IEEE Transactions on Nuclear Science",
+    "url": "https://doi.org/10.1109/tns.2026.3761258",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "复杂SoC上单个核心的处理器故障分析",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "WIP: Chat-Debugging: Large Language Model as a Hardware Debugging Assistant",
+    "authors": "Andrew Ash, John Hu",
+    "publish": "2026 IEEE Frontiers in Education Conference (FIE)",
+    "url": "https://doi.org/10.1109/fie68827.2026.11807100",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "工作中：聊天调试：大型语言模型作为硬件调试助手",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-7",
+    "title": "RGRL-TPI: A Relation-Aware Reinforcement Learning Approach for Fault Coverage Optimization via Test Point Insertion",
+    "authors": "Dapeng Yan, Haoru Jiang, Hui Xu, Mingsheng Cao, Jingkuan Song, Zhikuang Cai, Xiaoqing Wen",
+    "publish": "IEEE Transactions on Instrumentation and Measurement",
+    "url": "https://doi.org/10.1109/tim.2026.3761472",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "RGRL-TPI：一种通过测试点插入进行故障覆盖优化的关系感知强化学习方法",
+    "abstract_zh": "None"
+  }
+]
