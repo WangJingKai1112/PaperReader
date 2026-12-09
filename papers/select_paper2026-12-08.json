@@ -1,0 +1,101 @@
+[
+  {
+    "date": "2026-12-08",
+    "title": "XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq UltraScale+ FPGA",
+    "authors": "Yu-Chen Chao, Chi-Chia Tseng, How-Rern Lin",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12488v1",
+    "source": "arXiv",
+    "abstract": "This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of RV32I on a Zynq UltraScale+ FPGA (PYNQ-ZU). The operation itself matches the existing CORE-V instruction cv.dotsp.h, which we found only after implementation; the contribution is an end-to-end, measured integration into a small core. XDOTP16 is an R-type instruction in the custom-0 opcode space that executes in a single cycle in the EX stage on two DSP48E2 slices; the existing forwarding and hazard logic is reused without modification. The core also supports the Zbb bit-manipulation extension and the MUL instruction of RV32M. It is packaged as an AXI4-Lite IP and controlled from Python on the processing system. Verification combines an independently written Python ISA reference model with 12 directed testbenches, 64 riscv-arch-test cases, mutation testing, and cycle-by-cycle trace comparison on the board, and we report which layer exposed each problem we found. In RTL simulation, XDOTP16 speeds up dot-product, FIR, and 8x8 matrix-multiplication kernels by 1.53-1.81x over a scalar MUL-and-ADD baseline, entirely by shortening the dynamic instruction stream; per-repetition cycle counts measured on the board differ from simulation by at most 0.021%. A controlled out-of-context ablation over 12 implementation runs shows that the instruction costs two DSP48E2 slices, changes LUT and register counts by less than 1.5% at 100 MHz, and is not on the critical path. The full system meets timing at 100 MHz with a worst negative slack of +1.979 ns.",
+    "title_zh": "XDOTP16：一种基于Zynq UltraScale+ FPGA上五阶段RISC-V流水线的打包INT16点积自定义指令",
+    "abstract_zh": "本文介绍了XDOTP16，这是一个自定义的RISC-V指令，用于计算两个有符号16位整数打包对的点积，并将其集成到一个五级流水线处理器中，该处理器在Zynq UltraScale+ FPGA (PYNQ-ZU)上实现了RV32I的子集。该操作本身与现有的CORE-V指令cv.dotsp.h相匹配，但我们在实现后才发现了这一指令；我们的贡献是将其实测端到端地集成到一个小型核心中。XDOTP16是自定义-0操作码空间中的R型指令，在EX阶段使用两个DSP48E2切片在单个周期内执行；现有的转发和冒险逻辑无需修改即可重用。该核心还支持Zbb位操作扩展和RV32M的MUL指令。它被封装为AXI4-Lite IP，并由处理系统上的Python控制。验证结合了独立编写的Python ISA参考模型、12个定向测试台、64个riscv-arch-test用例、变异测试以及板上周期级跟踪比较，我们报告了发现每个问题时所暴露的层次。在RTL仿真中，与标量MUL-and-ADD基准相比，XDOTP16使点积、FIR和8x8矩阵乘法内核的速度提高了1.53-1.81倍，这完全是通过缩短动态指令流实现的；在板上测量的每重复周期计数与仿真结果相差不超过0.021%。在12次实现运行中进行的受控上下文消融研究表明，该指令需要两个DSP48E2切片，在100MHz下对LUT和寄存器数量的影响小于1.5%，且不在关键路径上。整个系统在100MHz下满足时序要求，最负的松弛时间为+1.979 ns。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection",
+    "authors": "Tuo Li, Shi-Min Hu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12419v1",
+    "source": "arXiv",
+    "abstract": "Detecting bugs in the Linux kernel remains challenging. Traditional static analysis scales to the entire kernel but often produces false positives because it cannot capture kernel-specific semantic information. LLM-based agents can reason about such information, but applying them to the Linux kernel is expensive and may require processing substantial irrelevant context. We present KernelSleuth, a typestate-guided agent with multi-dimensional kernel knowledge for cost-effective Linux bug detection. It collects information from source code, comments, documentation, and build information to construct multi-dimensional kernel knowledge. It then performs alias-aware typestate analysis to identify potential bugs and narrow the verification space. Finally, an agent uses the constructed knowledge to verify reports and eliminate false positives. By focusing verification on potential bug reports and providing precise evidence, KernelSleuth reduces the amount of information that must be analyzed. We evaluate KernelSleuth, powered by DeepSeek-V4.1-Flash, on Linux 6.16 for null-pointer dereferences, use-before-initialization, and use-after-free bugs. It identifies 109 potential issues, 80 of which are confirmed as real bugs, yielding a 26.6% false-positive rate. Of the 80 bugs, 54 were fixed in subsequent Linux versions, while 26 were previously unknown. We reported all previously unknown bugs to developers, and 22 have been confirmed. Notably, 8 bugs have received CVE identifiers. Analyzing the entire Linux kernel incurs approximately $32 in API costs. These results demonstrate that KernelSleuth enables practical, cost-effective LLM-assisted bug detection at the scale of a production operating system kernel.",
+    "title_zh": "一种具有多维核知识的状态引导代理，用于成本效益的缺陷检测",
+    "abstract_zh": "在Linux内核中检测漏洞仍然具有挑战性。传统的静态分析方法可以扩展到整个内核，但由于无法捕获内核特定的语义信息，常常产生误报。基于大型语言模型(LLM)的代理能够推理此类信息，但将其应用于Linux内核成本高昂，且可能需要处理大量无关上下文。我们提出了KernelSleuth，一种基于类型状态引导的代理，具有多维度内核知识，可实现经济高效的Linux漏洞检测。它从源代码、注释、文档和构建信息中收集信息，构建多维度内核知识。然后执行感知别名的类型状态分析，以识别潜在漏洞并缩小验证范围。最后，代理利用构建的知识验证报告并消除误报。通过专注于潜在漏洞报告并提供精确证据，KernelSleuth减少了必须分析的信息量。我们在Linux 6.16上评估了由DeepSeek-V4.1-Flash驱动的KernelSleuth，针对空指针解引用、使用前初始化和使用后释放漏洞。它识别出109个潜在问题，其中80个被确认为真实漏洞，误报率为26.6%。在这80个漏洞中，54个在后续Linux版本中得到修复，26个是先前未知的。我们将所有先前未知的漏洞报告给开发人员，其中22个已得到确认。值得注意的是，8个漏洞已获得CVE标识符。分析整个Linux内核的API成本约为32美元。这些结果表明，KernelSleuth能够在生产规模操作系统内核上实现实用、经济高效的LLM辅助漏洞检测。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "MatterProbe: Directed Greybox Fuzzing of Vendor-Specific Firmware Logic",
+    "authors": "Igor Mogou, Lucien Dikla Ngueleo, Kevin Jiokeng, Val{é}ria Loscri",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.12917v1",
+    "source": "arXiv",
+    "abstract": "Matter is an application-layer protocol designed to enable interoperability among heterogeneous IoT devices and vendors. While the official Matter SDK is extensively tested, vendor-specific code that extends it with proprietary features and business logic represents an important security-testing surface that is not directly covered by standard SDK-level testing. Testing such logic is challenging because embedded firmware statically combines application, SDK, and OS/RTOS code into a single binary, making vendor-specific functions difficult to isolate. In addition, physical devices provide limited execution visibility, preventing the coverage feedback required for greybox fuzzing. In this work, we present MATTERPROBE, a framework for identifying and selectively fuzzing vendorspecific logic in Matter based firmware. We formulate vendorcode identification as an Out-of-Distribution (OOD) detection problem, distinguishing known SDK/OS functions from previously unseen vendor-specific functions, which are then targeted by directed greybox fuzzing. To provide execution feedback, we develop a firmware rehosting environment for ESP and nRF platforms that preserves Matter communication while exposing basic-block coverage. Our system successfully rehosts 36 production firmware images, and our OOD detector achieves up to 96.7% AUROC, demonstrating the feasibility of automatically isolating vendor-specific code for targeted security testing.",
+    "title_zh": "MatterProbe: 针对供应商特定固件逻辑的定向灰盒模糊测试",
+    "abstract_zh": "Matter是一种应用层协议，旨在实现异构物联网设备和供应商之间的互操作性。虽然官方的Matter SDK经过了广泛测试，但供应商特定的代码通过专有功能和业务逻辑对其进行扩展，代表了标准SDK级别测试未直接覆盖的重要安全测试表面。测试此类逻辑具有挑战性，因为嵌入式固件将应用程序、SDK和操作系统/实时操作系统代码静态组合为单个二进制文件，使得供应商特定函数难以隔离。此外，物理设备提供有限的执行可见性，阻碍了灰盒模糊测试所需的覆盖率反馈。在这项工作中，我们提出了MATTERPROBE，一个用于识别和选择性模糊测试基于Matter的固件中供应商特定逻辑的框架。我们将供应商代码识别问题表述为分布外(OOD)检测问题，区分已知的SDK/OS函数和以前未见过的供应商特定函数，然后通过定向灰盒模糊测试针对这些函数。为了提供执行反馈，我们为ESP和nRF平台开发了固件重托管环境，该环境保留Matter通信同时暴露基本块覆盖率。我们的系统成功重托管了36个生产固件映像，我们的OOD检测器实现了高达96.7%的AUROC，证明了自动隔离供应商特定代码以进行针对性安全测试的可行性。"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Using a CCFI Security Scheme on a RISC-V Core to Observe EMFI Effects and Establish Fault Models",
+    "authors": "Virgile Bouchon, Olivier Potin, Jean-Baptiste Rigaud, Jean-Max Dutertre",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11819993",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用CCFI安全方案在RISC-V核心上观察EMFI效应并建立故障模型",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Generative models for simulation based filtering: Formulations and Empirical Comparisons",
+    "authors": "Mohammad Al-Jarrah, Wei Deng, Bamdad Hosseini, Amirhossein Taghvaei",
+    "publish": "IEEE Control Systems Letters",
+    "url": "https://doi.org/10.1109/lcsys.2026.3761387",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于模拟的滤波生成模型：公式化与经验比较",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "LLM-Guided Automated Assertion Generation Enhanced by Machine Learning",
+    "authors": "Niraj Prasad Bhatta, Ranga Vemuri",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11819990",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "机器学习增强的LLM引导自动断言生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Evaluating Software-based Hardware Abstraction as a Fault Injection Countermeasure",
+    "authors": "Tristan Clark, Jeffrey T. McDonald, Todd R. Andel",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11819979",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "评估基于软件的硬件抽象作为故障注入的对策",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Symbolic Triage of Gate-Level Information-Flow Evidence for Hardware Trojan Analysis",
+    "authors": "Dhruvakumar V. Aklekar, Chaitanya Bhure, Fareena Saqib",
+    "publish": "2026 IEEE Physical Assurance and Inspection of Electronics (PAINE)",
+    "url": "https://doi.org/10.1109/paine71115.2026.11819984",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "硬件木马分析中门级信息流证据的符号化分类",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-8",
+    "title": "Design and Verification of Double Precision Floating Point Division Using Vedic Mathematics",
+    "authors": "Navya Beri, Mohan Karthik Balaga, Neelima Arasada, Rajesh Boosi, Anilkumar Tirunagari",
+    "publish": "2026 4th IEEE International Conference on Industrial Electronics: Developments &amp; Applications (ICIDeA)",
+    "url": "https://doi.org/10.1109/icidea71740.2026.11818173",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于韦达数学的双精度浮点除法设计与验证",
+    "abstract_zh": "None"
+  }
+]
