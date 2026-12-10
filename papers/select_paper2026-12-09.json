@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-09",
+    "title": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
+    "authors": "Francois Costa, Mark Chen, Merritt Vassallo, Christos Kozyrakis, Thomas Bourgeat, Alex Aiken, Charly Castes, Azalia Mirhoseini",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14258v1",
+    "source": "arXiv",
+    "abstract": "AI agents have become very effective at generating and optimizing machine learning kernels, enabling the development of highly-specialized kernels at scale across a wide variety of accelerators. Automated kernel verification is the bottleneck of that process, both for quick validation within the agent loop and to enable the safe deployment of optimized kernels. Yet, existing verification tools provide limited support for asynchronous execution, target a single accelerator, and do not support common optimization patterns such as direct bit manipulations and mathematical approximations. We present Revolta, an accelerator-agnostic kernel verification framework with support for features and optimizations found in production-grade kernels. With Revolta, accelerator-specific frontends emit a shared representation consisting of an event graph and typed expressions. We show how the event graph enables synchronization and race detection checks across accelerator families. For well-synchronized kernels, we recover high-level mathematical intent despite approximations and bit-level manipulation. A fast canonicalization backend checks exact equivalence, while Lean handles harder proofs and error bounds. We implement support for NVIDIA PTX, AMD assembly, and AWS Trainium's NKI.ISA, and evaluate Revolta across 841 kernels. Revolta successfully verifies all 72 tested matrix multiplications with fused activations, as well as kernels with bit-level manipulations. We uncover bugs in 111 kernels, with 28 fixes accepted by maintainers so far, including in vLLM, CUTLASS, TensorRT-LLM, HipKittens, FlyDSL, AITER, and the NKI Library, spanning all three ISAs.",
+    "title_zh": "Revolta：一种用于验证机器学习内核的多ISA框架",
+    "abstract_zh": "AI代理在生成和优化机器学习内核方面变得非常有效，使得能够在各种加速器上大规模开发高度专业的内核。自动内核验证是该过程的一个瓶颈，既包括代理循环内的快速验证，也包括优化内核的安全部署。然而，现有的验证工具对异步执行的支持有限，仅针对单个加速器，并且不支持常见的优化模式，如直接位操作和数学近似。我们提出了Revolta，一个与加速器无关的内核验证框架，支持生产级内核中常见的功能和优化。使用Revolta，加速器特定的前端会发出一个共享表示，包括事件图和类型化表达式。我们展示了事件图如何实现跨加速器家族的同步和竞争条件检测。对于良好同步的内核，尽管存在近似和位级操作，我们仍能恢复高级数学意图。快速规范化后端检查精确等价性，而Lean处理更难的证明和误差边界。我们实现了对NVIDIA PTX、AMD汇编和AWS Trainium的NKI.ISA的支持，并在841个内核上评估了Revolta。Revolta成功验证了所有72个测试的带融合激活的矩阵乘法内核，以及包含位级操作的内核。我们在111个内核中发现了bug，其中28个修复已被维护者接受，包括vLLM、CUTLASS、TensorRT-LLM、HipKittens、FlyDSL、AITER和NKI Library中的修复，涵盖了所有三种ISA。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+    "authors": "Jiayi Tu, Jindong Tu, Baofu Han, Meng Zhang, Guoqing Li, Zushuai Xie, Tinghuan Chen",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14480v1",
+    "source": "arXiv",
+    "abstract": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to preserve verified progress during simulator-guided revisions. It further accumulates verification experience and transfers compatible decision priors across circuits, enabling continuous improvement without parameter updates. Experiments with six historical circuits and 32 distinct test circuits across three large language model backends demonstrate an average verified key performance indicator coverage of 76.42% within a budget of five model calls, outperforming the strongest independent baseline by 42.69 percentage points. With ten model calls, experience accumulation further increases coverage from 78.25% to 86.43%.",
+    "title_zh": "基于图的LLM代理用于自进化模拟测试台生成",
+    "abstract_zh": "自动化模拟测试台生成仍然是电路验证中的一个关键瓶颈，因为现有方法难以在生成灵活性与验证完整性之间取得平衡。我们提出了一种基于图的大型语言模型代理，用于自进化模拟测试台生成。该框架构建了一个分层图表示，整合了电路结构和验证语义，并将测试台生成为有限时域马尔可夫决策过程，以在模拟器指导的修订过程中保留已验证的进展。它进一步积累验证经验，并在不同电路间转移兼容的决策先验，实现无需参数更新的持续改进。在六个历史电路和32个不同测试电路上的实验，使用三种大型语言模型后端，表明在五次模型调用预算内，平均验证的关键性能指标覆盖率达到76.42%，比最强的独立基线高出42.69个百分点。在十次模型调用下，经验积累进一步将覆盖率从78.25%提高到86.43%。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification",
+    "authors": "Veni Mohan",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.14358v1",
+    "source": "arXiv",
+    "abstract": "Coverage closure is the signoff gate of RTL verification and, increasingly, the reward that LLM-driven stimulus generators optimize. Yet 100% coverage says only that every bin was hit, not which bugs it guarantees to expose. We define closure soundness: the fraction of faults for which a covergroup has a revealing bin, where every legal test exposes the fault. We derive bins from the map that determines hardware behavior: the compiler pullback of register-level regimes when firmware lowers user descriptors, and kill-region partitioning (KRP) of 2QBF robust-kill cubes when parameters reach RTL directly. On 45 deduplicated non-trivial mutants of three open-source modules, 1D covergroups guarantee none of the held-out axi_addr faults; KRP guarantees 92.3-100.0% and 85.7-100.0% on two modules (54.5-63.6% on the third) while partitioning the legal space; pinned covering arrays guarantee every fault but cover only 1.6-11.1%. On StridedTile-6L, a synthetic tiling compiler with 1.35M configurations and 750 random defects, a mechanical pullback guarantees 62.8% of mixed register defects in 11.8K bins, versus at most 44.8% for user-space crosses up to 30.6K bins. On an industrial block, both real bugs are mode-level and pullback bins grow only 1.008-1.21x under 4.8x scale-out. We release all code and data.",
+    "title_zh": "100%功能覆盖率保证什么？RTL验证中的闭合性完备性测量与实现",
+    "abstract_zh": "覆盖率闭合是RTL验证的签收关口，并且越来越成为LLM驱动激励生成器优化的目标。然而，100%的覆盖率仅表示每个bin都被命中，并不保证它能暴露哪些错误。我们定义了闭合完备性：对于一个covergroup，存在能够揭示错误的bin的故障比例，其中每个合法测试都能暴露该故障。我们从决定硬件行为的映射中导出bin：当固件降低用户描述符时，寄存器级区域的编译器回拉，以及当参数直接到达RTL时的2QBF鲁棒消除立方的消除区域分区（KRP）。在三个开源模块的45个去重非平凡变异体上，1D covergroup无法保证任何保留的axi_addr错误；KRP在两个模块上保证92.3-100.0%和85.7-100.0%（第三个模块为54.5-63.6%），同时划分合法空间；固定覆盖数组保证每个错误但仅覆盖1.6-11.1%。在StridedTile-6L上，这是一个具有135万配置和750个随机缺陷的合成平铺编译器，机械回拉在11.8K bin中保证62.8%的混合寄存器缺陷，而最多30.6K bin的用户空间交叉仅保证最多44.8%。在一个工业模块上，两个真实错误都是模式级别的，并且在4.8倍扩展下，回拉bin仅增长1.008-1.21倍。我们发布了所有代码和数据。"
+  },
+  {
+    "date": "2026-12-9",
+    "title": "P4Check: Verification and Debugging for Stateful P4 Programs",
+    "authors": "Tommaso Pacciani, L. Thomas van Binsbergen, Chrysa Papagianni",
+    "publish": "Proceedings of the 8th European P4 Workshop",
+    "url": "https://doi.org/10.1145/3843192.3856163",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "P4Check：面向有状态P4程序的验证与调试",
+    "abstract_zh": "None"
+  }
+]
