@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-12-10",
+    "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+    "authors": "Jun Yang, Wei Zhang, Kexin Pei, Shyam Ramji",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16993v1",
+    "source": "arXiv",
+    "abstract": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workflow in a brown-field case study of adding Qwen3-30B-A3B Mixture-of-Experts (MoE) inference to nano-vLLM, a pedagogical vLLM fork, which requires composing grouped-query attention (GQA), tensor (TP), expert (EP), and data (DP) parallelism, and a fused-MoE Triton kernel. (1) A verified microbenchmark suite: nine hand-implemented subcomponents, each with an AI-drafted Verus contract specifying shape, dtype, and routing/sharding invariants, machine-checked by Verus and human-audited against the implementation; the artifact is open source. (2) A composition theorem: the composed MoE variants refine a common reference semantics in the Verus model and satisfy four global properties (completeness, disjointness, data-race and deadlock freedom); it certifies two equivalent block-level replacements: a fused Triton kernel for the per-expert FFN loop, and a single all-reduce for three all-to-alls in the EP schedule at dp=1. (3) An agent-composed integration: given the components and their contracts, a coding agent builds the end-to-end nano-vLLM model, matching vLLM's GSM8K accuracy. The certified-equivalent variants yield up to 1.43x end-to-end speedup (1.24x from the fused kernel, 1.15x from the single all-reduce), while production vLLM's hand-tuned kernels remain 1.5-2.6x faster at matched accuracy. This work demonstrates an approach for using AI models to build verifiable critical-system software, such as model inference infrastructure.",
+    "title_zh": "从Vibe编码到验证编码：nano-vLLM中MoE推理支持的有人架构、AI辅助、人工审计验证案例研究",
+    "abstract_zh": "AI4Code模型已使\"氛围编程\"成为常态，但AI生成代码的正确性仍依赖于测试而非验证。随着代理能够廉价地起草证明，一种劳动分工应运而生：领域专家设计系统并说明每个子组件的属性，AI代理起草证明，人类专家根据组合定理审核这些证明，然后代理将经过验证的组件端到端组装起来。我们在一个案例研究中实例化了这一工作流程，即将Qwen3-30B-A3B混合专家(MoE)推理添加到nano-vLLM（一个教学用的vLLM分支）中，这需要组合分组查询注意力(GQA)、张量并行(TP)、专家并行(EP)和数据并行(DP)，以及一个融合的MoE Triton内核。(1) 一个经过验证的微基准测试套件：九个手工实现的子组件，每个都配有AI起草的Verus合约，指定形状、数据类型和路由/分片不变量，由Verus进行机器检查并由人类专家对照实现进行审核；该成果是开源的。(2) 一个组合定理：组合的MoE变体在Verus模型中细化了共同的参考语义，并满足四个全局属性（完整性、不相交性、数据竞争自由和死锁自由）；它验证了两个等效的块级替换：用于每个专家FFN循环的融合Triton内核，以及在EP调度中dp=1时用于三个全对全通信的单个全归约。(3) 一个代理组合的集成：给定组件及其合约，一个编码代理构建了端到端的nano-vLLM模型，达到了与vLLM相当的GSM8K准确率。经过验证的等效变体带来了高达1.43倍的端到端加速（融合内核带来1.24倍加速，单个全归约带来1.15倍加速），而生产版vLLM的手工调整内核在相同准确率下仍保持1.5-2.6倍的更快速度。这项工作展示了一种使用AI模型构建可验证关键系统软件（如模型推理基础设施）的方法。"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+    "authors": "Deborah Amanor, Kuo-Yun Liang, Mahshid Helali Moghadam, Jan Tobias Mühlberg",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16775v1",
+    "source": "arXiv",
+    "abstract": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints limit the feasibility of testing diverse attack scenarios on real vehicles, which leads to a scarcity of representative attack data. To address this challenge, we present an approach for generating synthetic attack data for Diagnostics over IP (DoIP) in Automotive Ethernet networks. Using a controlled Hardware-in-the-Loop (HiL) setup, we simulate representative on-board attack scenarios and capture both benign and malicious traffic that reflects protocol behavior, payload structures, and adversarial patterns. Beyond data generation, we assess the usefulness of the resulting dataset for IDS development by extracting Indicators of Compromise (IoCs) and evaluating baseline machine-learning classifiers. The results show that the generated traffic contains distinguishable attack characteristics that can support learning-based detection. This work provides a practical foundation for data-driven security research in automotive networks to advance IDS development in connected vehicle environments.",
+    "title_zh": "汽车以太网攻击场景生成探索的行业经验：聚焦于DoIP",
+    "abstract_zh": "联网车辆的增长对车载网络安全解决方案提出了迫切需求，特别是入侵检测（IDS）和响应系统，以应对不断变化的威胁环境。随着攻击技术变得更加复杂，自适应的机器学习（ML）机制对于检测当前和新兴威胁至关重要。然而，安全、成本和伦理方面的限制限制了在真实车辆上测试各种攻击场景的可行性，这导致了代表性攻击数据的稀缺。为应对这一挑战，我们提出了一种为汽车以太网网络中的IP诊断（DoIP）生成合成攻击数据的方法。通过使用受控的硬件在环（HiL）设置，我们模拟了代表性的车载攻击场景，并捕获了反映协议行为、有效负载结构和对抗模式的良性流量和恶意流量。除了数据生成外，我们还通过提取入侵指标（IoCs）和评估基线机器学习分类器，评估了所得数据集对IDS开发的有用性。结果表明，生成的流量包含可区分的攻击特征，可以支持基于学习的检测。这项工作为汽车网络中的数据驱动安全研究提供了实用基础，以促进联网车辆环境中的IDS开发。"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning",
+    "authors": "Samuel Pagliarini, Mayler Martins",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.17157v1",
+    "source": "arXiv",
+    "abstract": "Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for nearly every task in chip design, from RTL/testbench generation at the front-end to DRC cleanup at the back-end. Writing RTL, however, is not the same as understanding what that RTL represents and what it becomes after logic synthesis. This report addresses the lack of understanding of how LLMs reason about RTL constructs. We ask four frontier models with different capabilities to reason about four synthesis-relevant properties of common RTL idioms (flip-flop inference, clock gating, toggle propagation, and reset style) on ten targeted counterexamples and eight curated cryptographic cores. We then compare every answer with ground truth results from Cadence Genus. Our central finding is that LLMs do not speak RTL natively: On straightforward code, the models agree closely with Genus; on code whose meaning depends on synthesis semantics, most of them do not. GPT-5.6 Sol matches Genus exactly on six of the ten counterexamples, while the other three models match only the baseline, and on a 2048-bit RSA core three of the four models overestimate the flip-flop count by more than 11x. All prompts, counterexamples, curated designs, and results are open sourced.",
+    "title_zh": "大语言模型是否\"说\"RTL？一份关于RTL解释和逻辑合成推理的报告",
+    "abstract_zh": "大型语言模型（LLM）现在能够生成令人瞩目的寄存器传输级（RTL）设计，并且正被采纳为芯片设计几乎所有任务的助手，从前端的RTL/测试台生成到后端的DRC清理。然而，编写RTL代码并不等同于理解该RTL代码所代表的含义以及经过逻辑综合后的结果。本报告旨在解决对LLM如何推理RTL构造的理解不足问题。我们让四个具有不同能力的前沿模型针对四种综合相关的常见RTL惯用属性（触发器推断、时钟门控、翻转传播和复位风格）在十个针对性反例和八个精选的加密核心上进行推理。然后，我们将每个答案与来自Cadence Genus的基准真实结果进行比较。我们的核心发现是：LLM并非原生理解RTL语言：在简单直接的代码上，模型与Genus的结果高度一致；而在那些含义依赖于综合语义的代码上，大多数模型则无法做到这一点。GPT-5.6 Sol在十个反例中有六个与Genus完全匹配，而其他三个模型仅与基线匹配；在一个2048位的RSA核心上，四个模型中有三个高估了触发器数量，误差超过11倍。所有提示、反例、精选设计和结果均已开源。"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Vigil: Scalable Deductive Liveness Verification for RTL",
+    "authors": "Jingyu Ke, Boxuan Liang, Jingyang Li, Guoqiang Li",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16181v1",
+    "source": "arXiv",
+    "abstract": "Verifying unbounded liveness of register-transfer-level (RTL) hardware is essential for ruling out deadlocks, livelocks, and starvation that can hang a system even when all safety invariants hold, yet remains intractable on realistic multi-module designs. Symbolic liveness checkers either blow up in BDD size on wide datapaths or stall during IC3/PDR reachability search once cross-module handshakes couple with wide counters. Deductive verification diagrams avoid multi-frame unrolling via predicate graphs and ranking functions, but embed temporal acceptance directly into the graph structure and rely on manual node splitting and rank construction. We present Vigil, a deductive RTL liveness verifier built on a sound certificate calculus for full Linear Temporal Logic (LTL). Vigil encodes past temporal obligations in deterministic Boolean history variables to rewrite specifications and fairness assumptions into memoryless reactivity normal form, turning arbitrary LTL verification into fair bad-cycle elimination on a property-free predicate graph. To discharge candidate strongly connected components (SCCs) without splitting graph nodes, activated bit-vector ranking functions trigger descent on hardware progress events and reduce proof checking to independent single-step word-level SMT queries, complemented by symbolic lasso and recurrent-set refutation witnesses. An LLM-driven counterexample-guided loop automates search by generating and refining candidate certificates from obligation-local checker diagnostics. Across 340 SystemVerilog liveness benchmarks, including designs from OpenTitan, CVA6, and PULP, Vigil resolves 338 (99.4%), proving 322 and refuting 16, versus 241 (70.9%) for nuXmv, and 99 of 101 (98.0%) multi-module designs, including all 28 (100%) supported by baseline frontends versus 8 (28.6%) for SymbiYosys and 7 (25.0%) for nuXmv.",
+    "title_zh": "Vigil：RTL可扩展演绎式活跃性验证",
+    "abstract_zh": "验证寄存器传输级(RTL)硬件的无界活性对于排除死锁、活锁和饥饿至关重要，这些情况即使在所有安全不变式都成立时也可能导致系统挂起，但在实际的多模块设计中仍然难以处理。符号化活性检查器要么在宽数据通路上导致BDD规模爆炸，要么在IC3/PDR可达性搜索过程中停滞，特别是当跨模块握手与宽计数器结合时。演绎验证图通过谓词图和排名函数避免了多帧展开，但将时序接受直接嵌入到图结构中，并依赖于手动节点分割和排名构建。我们提出了Vigil，一个基于完整的线性时序逻辑(LTL)的健全证书演算的演绎RTL活性验证器。Vigil将过去时序义务编码为确定性布尔历史变量，将规范和公平性假设重写为无记忆反应范式，将任意LTL验证转化为无属性谓词图上的公平坏环消除。为了在不分割图节点的情况下释放候选强连通分量(SCCs)，激活的位向量排名函数触发硬件进展事件的下降，并将证明检查简化为独立的单步字级SMT查询，辅以符号套索和循环集反驳见证。由大型语言模型驱动的反例引导循环通过从义务局部检查器诊断中生成和改进候选证书来自动化搜索。在340个SystemVerilog活性基准测试中，包括OpenTitan、CVA6和PULP的设计，Vigil解决了338个(99.4%)，证明了322个，反驳了16个，而nuXmv解决了241个(70.9%)，99个多模块设计中的101个(98.0%)，包括基线前端支持的28个(100%)，而SymbiYosys为8个(28.6%)，nuXmv为7个(25.0%)。"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Practical Lifted Sampling for Two-Variable Logic with Counting Quantifiers",
+    "authors": "Kuncheng Zou, Václav Kůla, Yuanhong Wang, Yuyi Wang, Yi Chang, Ondřej Kuželka",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.16091v1",
+    "source": "arXiv",
+    "abstract": "Constrained sampling aims to generate structured objects that satisfy hard global requirements while following a prescribed distribution. First-order logic provides a compact language for expressing such requirements, and weighted first-order model sampling (WFOMS) turns it into a general sampling framework. Although WFOMS is known to be tractable for the two-variable fragment with counting quantifiers $\\mathbf{C}^2$, an expressive syntactic subclass of first-order logic, the previous lifted sampler (WMS) makes many expensive calls to a weighted first-order model counter for each sample. We therefore introduce FastWMS, an exact lifted sampler for weighted $\\mathbf{C}^2$ models. FastWMS exploits symmetries in WFOMS to group exponentially many partially generated models into polynomially many compact summaries, allowing the total weights of their valid completions to be computed once during preprocessing and reused across samples. Preprocessing stores the intermediate weights of a single lifted count. For a fixed sentence under unit-cost arithmetic, sampling all element types and pairwise relations then takes worst-case-optimal $O(n^2)$ time. Including preprocessing, FastWMS is up to three orders of magnitude faster than WMS for batches of 1,000 models and handles full-$\\mathbf{C}^2$ instances that the previous sampler cannot process in practice. Compared with the knowledge-compilation sampler KUS, FastWMS often requires less preprocessing and scales to larger domains, although KUS reaches larger four-type Stable Roommates instances.",
+    "title_zh": "带计数量词的双变量逻辑的实用提升采样",
+    "abstract_zh": "约束采样旨在生成满足硬性全局要求且遵循指定分布的结构化对象。一阶逻辑为表达此类要求提供了简洁的语言，而加权一阶模型采样(WFOMS)则将其转化为通用采样框架。尽管已知WFOMS对于带有计数量词$\\mathbf{C}^2$的一阶逻辑 expressive 语法子类是可处理的，但之前的提升采样器(WMS)在每个样本生成时需要多次调用加权一阶模型计数器，代价高昂。因此，我们引入了FastWMS，这是一个针对加权$\\mathbf{C}^2$模型的精确提升采样器。FastWMS利用WFOMS中的对称性，将指数级多的部分生成模型分组为多项式级少的紧凑摘要，使得它们有效补全的总权重可以在预处理阶段计算一次并在多个样本间重用。预处理存储单个提升计数的中间权重。在单位成本算术下，对于固定句子，采样所有元素类型和二元关系的最坏情况时间复杂度为最优的$O(n^2)$。包括预处理在内，对于1,000个模型的批次，FastWMS比WMS快三个数量级，并能处理先前采样器在实际中无法处理的完整$\\mathbf{C}^2$实例。与知识编译采样器KUS相比，FastWMS通常需要较少的预处理并能扩展到更大的域，尽管KUS能处理更大的四类型稳定室友问题实例。"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Atomic Silicon Arithmetic Design and Verification under Internal Omissions",
+    "authors": "Seyed-Sajad Ahmadpour, Mohammad Gholami, Mohammad Reza Rahmani Dadokolaei",
+    "publish": "IEEE Design &amp; Test",
+    "url": "https://doi.org/10.1109/mdat.2026.3762057",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "内部缺失情况下的原子硅算术设计与验证",
+    "abstract_zh": "None"
+  }
+]
