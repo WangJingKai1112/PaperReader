@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2026-12-14",
+    "title": "Incremental Search-based Test Generation for Navigation Software in Maritime Autonomous Vessels",
+    "authors": "Karoline Nylænder, Aitor Arrieta, Shaukat Ali, Paolo Arcaini, Fuyuki Ishikawa",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22404v1",
+    "source": "arXiv",
+    "abstract": "Ensuring the reliability of navigation software in autonomous vessels (AVs) through simulation-based testing is challenging due to high simulation costs. The navigation software is often waypoint-based, where an AV follows a given set of waypoints to reach its destination safely. Generating all waypoints simultaneously (i.e., a global search approach) to test the navigation software results in a high-dimensional search space and high simulation cost, as each generated test must be evaluated by executing the full trajectory. Such an approach may miss failures that occur early in navigation. To this end, we propose IncWP, a multi-objective evolutionary strategy that decomposes a path defined by a set of waypoints into incremental evaluations of waypoints by fixing previously tested waypoints and evolving only the current waypoint. We conducted an empirical evaluation in the Marine System Simulator to test the navigation software of three AVs: one overwater vessel and two underwater vessels. The results demonstrated that IncWP is more efficient than global search methods in terms of computational time. Moreover, IncWP identifies navigation failures much faster, in the order of minutes rather than hours. Our results show that waypoint decomposition can improve testing efficiency and enable early detection of failures in the navigation software.",
+    "title_zh": "面向船舶自主导航软件的增量搜索测试生成",
+    "abstract_zh": "通过基于仿真的测试确保自主船舶(AVs)导航软件的可靠性具有挑战性，因为仿真成本高昂。导航软件通常是基于航点的，即自主船舶遵循给定的航点集以安全到达目的地。同时生成所有航点（即全局搜索方法）来测试导航软件会导致高维搜索空间和高仿真成本，因为每个生成的测试都需要通过执行完整轨迹来评估。这种方法可能会错过导航早期发生的故障。为此，我们提出了IncWP，一种多目标进化策略，它将一组航点定义的路径分解为航点的增量评估，通过固定已测试的航点，仅进化当前航点。我们在船舶系统模拟器中对三艘自主船舶的导航软件进行了实证评估：一艘水面船舶和两艘水下船舶。结果表明，IncWP在计算时间方面比全局搜索方法更高效。此外，IncWP能更快地识别导航故障，以分钟而非小时为单位。我们的研究表明，航点分解可以提高测试效率，并能够及早发现导航软件中的故障。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Covering Sequences for Insertions or Deletions",
+    "authors": "Huy Pham, Hoang Ta, Van Khu Vu",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22538v1",
+    "source": "arXiv",
+    "abstract": "Motivated by applications such as the testing of event detectors, we study the minimum length of a covering sequence for insertions or deletions. Over an alphabet of size $q$, such a sequence is a cyclic word whose length-$n$ windows form a covering code of radius $R$. Specifically, for insertions, every word of length $n+R$ must contain some window as a subsequence, whereas for deletions, every word of length $n-R$ must be a subsequence of some window. We first show that, for every fixed $q$ and $R$, this minimum length has order $q^n/n^R$ for both insertions and deletions, which is also the order of the minimum size of an ordinary covering code. To prove the upper bound, we give a transfer construction that combines an ordinary covering code with an unavoidable set. From an algorithmic point of view, we use Varshamov--Tenengolts-type syndromes to construct two explicit deletion covering sequences of order-optimal length. For both sequences, we also give algorithms that find a window covering any given word, and read the window at any given address, in time polynomial in $n$ and $q$.",
+    "title_zh": "插入或缺失的覆盖序列",
+    "abstract_zh": "受事件检测器测试等应用的启发，我们研究了针对插入或删除操作的最小覆盖序列长度。在一个大小为 $q$ 的字母表上，这样的序列是一个循环词，其长度为 $n$ 的窗口构成了半径为 $R$ 的覆盖码。具体来说，对于插入操作，每个长度为 $n+R$ 的词必须包含某个窗口作为子序列；而对于删除操作，每个长度为 $n-R$ 的词必须是某个窗口的子序列。我们首先证明，对于每个固定的 $q$ 和 $R$，无论是插入还是删除操作，这个最小长度都具有 $q^n/n^R$ 的量级，这也是普通覆盖码最小大小的量级。为了证明上界，我们提供了一种传递构造方法，将普通覆盖码与不可避免集相结合。从算法的角度来看，我们使用Varshamov-Tenengolts型校验子来构造两个具有最优量级长度的显式删除覆盖序列。对于这两个序列，我们还给出了算法，能够在多项式时间内（以 $n$ 和 $q$ 为度量）找到覆盖任意给定词的窗口，以及在任意给定地址读取窗口。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Efficient Multi-modal Verification of Distributed Protocols",
+    "authors": "Yueyang Feng, Qiyuan Zhao, Dipesh Kafle, George Pîrlea, Vasilii Nesterov, Riyaz Ahuja, Linard Arquint, Ilya Sergey",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22330v1",
+    "source": "arXiv",
+    "abstract": "Formally verifying distributed protocols has traditionally required months of expert effort. Large language models (LLMs) have accelerated this process, but existing protocol verifiers limit what they can do: on large protocols, these verifiers give slow and inconclusive feedback on candidate inductive invariants, and proofs that need mathematical reasoning are beyond the reach of their SMT solvers. We address these challenges with a multi-modal verifier, which combines dynamic validation and SMT-based automation with an interactive theorem prover. We build on Veil, a multi-modal verifier in Lean. To simplify invariant inference, we let the agent rewrite a protocol into more abstract versions, and develop Lean tactics that automate the refinement proofs carrying safety properties back to the original. To make SMT reasoning efficient, we shrink SMT queries by premise selection and goal framing, and encode protocols with type classes, so that an agent can apply the solver inside Lean and fall back to interactive proofs with mathematical libraries where the solver fails. To prove liveness, which prior agentic verifiers largely ignore, we add a temporal proof mode to Veil. We evaluate our system on safety and liveness properties of a diverse suite of distributed protocols, including consensus algorithms and Byzantine fault-tolerant protocols. It solves more verification tasks than the state of the art at lower cost, and uncovers three previously unknown property violations in TLAPS-Bench, a challenging verification benchmark.",
+    "title_zh": "分布式协议的高效多模态验证",
+    "abstract_zh": "形式化验证分布式协议传统上需要专家数月的工作量。大型语言模型（LLMs）加速了这一过程，但现有的协议验证器限制了它们的能力：对于大型协议，这些验证器对候选归纳不变式提供缓慢且不明确的反馈，而需要数学推理的证明则超出了其SMT求解器的能力范围。我们通过一个多模态验证器解决了这些挑战，该验证器结合了动态验证和基于SMT的自动化与交互式定理证明器。我们在Veil（Lean中的一个多模态验证器）的基础上进行构建。为了简化不变式推断，我们让代理将协议重写为更抽象的版本，并开发了Lean策略来自动化将安全属性细化回原始协议的证明。为了提高SMT推理的效率，我们通过前提选择和目标框架缩小SMT查询范围，并使用类型类对协议进行编码，以便代理可以在Lean内部应用求解器，并在求解器失败时回退到使用数学库的交互式证明。为了证明活性（liveness）——这是先前代理验证器 largely 忽略的方面——我们为Veil添加了时序证明模式。我们在各种分布式协议的安全性和活性属性上评估了我们的系统，包括共识算法和拜占庭容错协议。它在较低成本下解决了比现有技术更多的验证任务，并在TLAPS-Bench（一个具有挑战性的验证基准）中发现了三个先前未知的属性违规。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Facts, Guidance, Execution: What an LLM Needs to Find Behavioral Inconsistencies in State Machine",
+    "authors": "Shaoang Zhang, Ji Wu, Jiuhui Ding",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21953v1",
+    "source": "arXiv",
+    "abstract": "Engineers construct state machine models from textual business descriptions. Unclear descriptions or misunderstandings may cause inconsistencies between a model and its description. Some inconsistencies involve cross-transition behavior and are therefore difficult for a large language model (LLM) to detect by directly comparing the model with its description. We propose iFAGE (inconsistency uncovering with FActs, Guidance, and Execution), an agent harness that supports LLMs in discovering behavioral inconsistencies in state machines through facts, guidance, and execution. Through model analysis, iFAGE provides the LLM with explicit facts about states, transitions, and path relations. It then guides the LLM with rules for generating structural and behavioral candidates separately and uses the results of applicable checks to support semantic review and report selection. Based on the publicly available data set, we evaluate iFAGE using four LLMs on 54 description-state machine pairs. Compared with the baseline of direct discovery by the same LLM, iFAGE increases the overall recall by 19.08-21.15% on all four LLMs, the L2 recall by 24.79-42.74%, and precision by 7.02-25.55% on three of them. The ablation experiments show that facts enable LLMs to propose candidates involving cross-transition relations, guidance keeps local-relation issues from being lost and intercepts incorrect statements about the model, and execution feedback filters out reports with a higher error rate.",
+    "title_zh": "事实、指导、执行：大语言模型在状态机中发现行为不一致性所需的要素",
+    "abstract_zh": "工程师从文本业务描述中构建状态机模型。不清晰的描述或误解可能导致模型与其描述之间存在不一致。一些不一致涉及跨转换行为，因此大型语言模型(LLM)难以通过直接比较模型与其描述来检测。我们提出了iFAGE（基于事实、指导和执行的不一致性发现），这是一个代理框架，支持LLM通过事实、指导和执行来发现状态机中的行为不一致性。通过模型分析，iFAGE为LLM提供关于状态、转换和路径关系的明确事实。然后，它通过分别生成结构和行为候选的规则来指导LLM，并使用适用检查的结果来支持语义审查和报告选择。基于公开可用的数据集，我们在54对描述-状态机对上使用四个LLM评估了iFAGE。与相同LLM直接发现的基线相比，iFAGE在所有四个LLM上将总体召回率提高了19.08-21.15%，L2召回率提高了24.79-42.74%，并在其中三个LLM上将精确度提高了7.02-25.55%。消融实验表明，事实使LLM能够提出涉及跨转换关系的候选，指导防止局部关系问题被遗漏并拦截关于模型的不正确陈述，而执行反馈则过滤掉错误率较高的报告。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Formal Modeling and Verification of BEEFY, a Protocol for Supporting Light Clients",
+    "authors": "Daniel O. Dirdal, Leander Jehl, Bhargav Nagaraja Bhatt, Hein Meling, Nejm Saadallah",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22346v1",
+    "source": "arXiv",
+    "abstract": "A blockchain involves participants with diverse roles and resources. Resource-constrained participants, called light clients, cannot validate every block but still need a way to follow the chain. To support light clients, a justification layer on top of the finality layer can provide succinct proofs of finalized blocks. The same proofs also let cross-chain bridges track the state of the chain. BEEFY is a justification protocol deployed on the Polkadot blockchain. Since light clients and bridges follow Polkadot's state through BEEFY, it is critical that BEEFY is correct. We specify BEEFY in the formal specification language TLA+. In doing so, we find that Polkadot's informal specification admits a deadlock, which our corrected specification avoids, as the implementation does. We check our specification with the model checkers TLC and Apalache, but only on small models. To cover all values of its parameters, we then use the TLA+ Proof System to write machine-checked proofs that it satisfies safety and liveness properties. In particular, we show that, even under asynchrony, the blocks that carry the next validator set are justified in order and every honest validator eventually accepts their justification proofs. Under asynchrony, however, other blocks can remain unjustified forever, so justification can fall arbitrarily far behind finalization. To study this lag, we write a simplified real-time specification of BEEFY that assumes synchrony, in which message delays are bounded. We prove that justification keeps up with finalization when faulty validators are silent. Faulty validators that vote can still make justification fall arbitrarily far behind, leaving light clients with a stale view.",
+    "title_zh": "BEEFY协议的正式建模与验证：支持轻量级客户端的协议",
+    "abstract_zh": "区块链涉及具有不同角色和资源的参与者。资源受限的参与者称为轻客户端，它们无法验证每个区块，但仍需要一种方式来跟随链的发展。为了支持轻客户端，在最终性层之上可以添加一个证明层，提供已最终区块的简洁证明。相同的证明也让跨链桥能够跟踪链的状态。BEEFY是一种在Polkadot区块链上部署的证明协议。由于轻客户端和桥通过BEEFY跟随Polkadot的状态，因此BEEFY的正确性至关重要。我们使用形式化规范语言TLA+来规范BEEFY。在此过程中，我们发现Polkadot的非形式化规范存在死锁，而我们的修正规范避免了这一问题，正如实际实现所做的那样。我们使用模型检查器TLC和Apalache检查了我们的规范，但仅限于小型模型。为了覆盖其参数的所有值，我们随后使用TLA+证明系统编写了机器检查的证明，以验证其满足安全性和活性属性。特别是，我们表明，即使在异步情况下，携带下一个验证者集的区块也会按顺序得到证明，并且每个诚实验证者最终都会接受其证明。然而，在异步情况下，其他区块可能永远无法得到证明，因此证明可能远远落后于最终化。为了研究这种滞后，我们编写了一个简化的BEEFY实时规范，该规范假设同步性（即消息延迟有界）。我们证明，在有故障的验证者保持沉默的情况下，证明能够跟上最终化的进度。而有故障且参与投票的验证者仍然可能导致证明远远落后于最终化，使轻客户端持有过时的视图。"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Evolutionary Generation of Hardware-Trojan Variants in Gate-Level Netlists Via Circuit Redundancy",
+    "authors": "Sho Yoshimi, Nozomu Togawa",
+    "publish": "2026 IEEE Conference on Dependable, Autonomic and Secure Computing (DASC)",
+    "url": "https://doi.org/10.1109/dasc71891.2026.00015",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于电路冗余的门级网表中硬件木马变体的进化生成",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Improving Efficiency of Credibility Assessment for Hardware-in-the-Loop Simulations by Adapting DevOps",
+    "authors": "David Schlatzer, Sebastian Willke, Felix Beringhoff, Nick Schade, Florian Krauns, Stefan Konwalinka, Jürgen Pannek",
+    "publish": "IEEE Open Journal of Intelligent Transportation Systems",
+    "url": "https://doi.org/10.1109/ojits.2026.3763967",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "通过适应DevOps提高硬件在环仿真的可信度评估效率",
+    "abstract_zh": "None"
+  }
+]
