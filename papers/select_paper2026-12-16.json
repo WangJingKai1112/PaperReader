@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-16",
+    "title": "RTLGuard: Intent-Driven RTL Vulnerability Detection via LLMs",
+    "authors": "Hao Shen, Mingsong Chen",
+    "publish": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "url": "https://doi.org/10.1109/tcad.2026.3724460",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "RTLGuard：基于大语言模型的意图驱动型RTL漏洞检测",
+    "abstract_zh": "None"
+  }
+]
