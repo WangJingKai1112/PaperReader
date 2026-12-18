@@ -1,6 +1,72 @@
 [
   {
     "date": "2026-12-16",
+    "title": "Hopper++: LLM-driven Hybrid Library Fuzzing",
+    "authors": "Hanyu Wang, Yunlong Lyu, Peng Chen, Hao Chen",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.26650v1",
+    "source": "arXiv",
+    "abstract": "Library fuzzing requires exploring API call sequences and argument values that jointly determine which library behaviors a test can reach. Hopper enables automated exploration of this space by encoding API interactions as domain-specific language (DSL) programs and executing them through an interpreter. Runtime coverage feedback guides the exploration, but vast search spaces make it inefficient. Recent work on harness generation shows that large language models (LLMs) can use API semantic knowledge to construct meaningful call sequences. To take advantage of LLMs, we propose hybrid library fuzzing, which combines interpretative, coverage-guided exploration with continuous LLM guidance, and implement it in Hopper++. Hopper++ uses coverage feedback to target underexplored APIs and effective examples to guide DSL generation. Across 17 libraries, Hopper++ achieves an 81.59% branch coverage gain over Hopper in 24-hour fuzzing campaigns and reports 10 new bugs, nine confirmed by upstream developers.",
+    "title_zh": "Hopper++：基于大语言模型的混合库模糊测试",
+    "abstract_zh": "库模糊测试需要探索API调用序列和参数值，这些因素共同决定了测试可以达到哪些库行为。Hopper通过将API交互编码为领域特定语言(DSL)程序并通过解释器执行，实现了对此空间的自动化探索。运行时覆盖率反馈指导探索过程，但巨大的搜索空间使其效率低下。最近的测试工具生成研究表明，大型语言模型(LLM)可以利用API语义知识构建有意义的调用序列。为了利用LLM的优势，我们提出了混合库模糊测试方法，将解释性、覆盖率引导的探索与持续的LLM指导相结合，并在Hopper++中实现了该方法。Hopper++使用覆盖率反馈来针对探索不足的API，并使用有效示例指导DSL生成。在针对17个库的24小时模糊测试活动中，Hopper++相比Hopper实现了81.59%的分支覆盖率提升，并报告了10个新漏洞，其中9个已被上游开发者确认。"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+    "authors": "Yinshuai Li, Jinyan Xu, Liangwei Qiu, Wei Peng, Yinqian Zhang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.26821v1",
+    "source": "arXiv",
+    "abstract": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. The three references validate one another in co-simulation, and each of them scores a separate task on the bug. In these tasks, the agent must localize the bug, write an assertion that detects it, and generate a stimulus that triggers it. In addition, design-comprehension probes on the six processor and SoC designs that contain the bugs show how well agents comprehend the RTL. In total, Triptych comprises 1,300 task instances over 122,888 lines of RTL. Seven LLM agents with repository-navigation tools localize the buggy module with 83.0% F1 on average but the buggy statements with 54.0%. They reach 61.4% on assertion generation and 46.5% on stimulus generation. Per-bug scores of the three tasks correlate weakly, with mean Spearman coefficients between 0.11 and 0.21. Therefore, for each bug, the score of one task is a weak proxy for the others, and Triptych reports all three.",
+    "title_zh": "三联画：基于RTL错误、关联根本原因、断言和激励的LLM代理基准测试",
+    "abstract_zh": "为RTL调试和验证部署LLM代理需要诊断哪些推理步骤成功，哪些失败。然而，现有基准测试通常针对每个错误仅评估单一的端到端结果，例如补丁通过率，这掩盖了失败是源于故障定位、不变量规范还是测试生成。我们引入Triptych，一个存储库级别的基准测试，它为130个RTL错误中的每一个都标注了三个相互关联的参考，即根本原因语句、违规检测断言以及正向/负向激励。这三个参考在协同仿真中相互验证，并且在每个错误上分别评分一个任务。在这些任务中，代理必须定位错误、编写检测它的断言以及生成触发它的激励。此外，对包含这些错误的六个处理器和SoC设计的设计理解探针展示了代理对RTL的理解程度。总的来说，Triptych包含122,888行RTL上的1,300个任务实例。七个具有存储库导航工具的LLM代理平均以83.0%的F1分数定位到错误模块，但仅以54.0%的分数定位到错误语句。他们在断言生成上达到61.4%，在激励生成上达到46.5%。三个任务的每个错误分数相关性较弱，平均Spearman系数在0.11到0.21之间。因此，对于每个错误，一个任务的分数是其他任务的弱代理，Triptych报告所有三个分数。"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "ESBMC v8.7: Choosing a Type Encoding per Value for Bounded Model Checking of Python (Competition Contribution)",
+    "authors": "Weiqi Wang, Bruno Farias, Rafael Sá Menezes, Xianzhiyu Li, Fernanda Alice Duarte, Rosiane de Freitas, Sergillam B. Oliveira, Eddie B. de Lima Filho, Lucas C. Cordeiro",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.26325v1",
+    "source": "arXiv",
+    "abstract": "ESBMC-Python verifies Python programs by translating them into the GOTO language of the software model checker ESBMC. The central difficulty is that a Python name can hold values of different types, while a bit-precise encoding gives each variable one type. ESBMC-Python therefore chooses, for each value, how it is represented in the formulae. Where it is safe, it duplicates code so that each copy has fixed types, and a list statically proved to hold only integers becomes a typed array. A runtime type tag remains only where neither applies, and an unsupported operation on a tagged value becomes a check that fails only on paths that reach it. A reported violation must first be confirmed by concrete execution in CPython or by re-solving with unbounded integers. In its first participation in the Python category, ESBMC-Python scored 2364 points with no incorrect results, ranking third of four verifiers in the overall category.",
+    "title_zh": "ESBMC v8.7：为Python有界模型检查按值选择类型编码（竞赛贡献）",
+    "abstract_zh": "ESBMC-Python通过将Python程序翻译为软件模型检查器ESBMC的GOTO语言来验证Python程序。其核心难点在于Python名称可以持有不同类型的值，而位精确编码则为每个变量分配单一类型。因此，ESBMC-Python为每个值选择如何在公式中表示。在安全的情况下，它会复制代码使每个副本具有固定类型，并且被静态证明仅包含整数的列表会变成类型化数组。仅在两种情况都不适用时，才会保留运行时类型标签，而对标记值的不支持操作会变成仅在到达该路径时失败的检查。报告的违规必须首先通过CPython中的具体执行或通过使用无界整数重新解决来确认。在首次参加Python类别时，ESBMC-Python获得了2364分，没有错误结果，在总体类别中排名第四位中的第三位。"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "PLC-TGV: Detecting PLC Logic Bombs with Trigger-Guided Test Generation and Symbolic Verification",
+    "authors": "Ang Jia, Shun Wang, Yaxin Duan, Zhilei Ren, Xiaochen Li, He Jiang",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.25903v1",
+    "source": "arXiv",
+    "abstract": "A logic bomb in a programmable logic controller (PLC) program is malicious code that can activate under specific conditions and then disrupt the physical process. Detecting PLC logic bombs presents two challenges: efficiently discovering hidden, long-delayed triggers and supporting detection decisions with sufficient evidence. In this paper, we present PLC-TGV, which combines trigger-guided test generation with symbolic verification. To address the first challenge, PLC-TGV generates multi-scan test cases by tracing data and control dependencies backward from the variables in the safety requirement and using the relevant state updates to estimate when a trigger may activate. To address the second challenge, PLC-TGV issues an alert only after independent replay confirms a violation. If testing yields no confirmed violation, PLC-TGV uses symbolic verification to search for a counterexample or establish that the specified safety requirement holds under the model. Across 998 tasks, PLC-TGV achieved an F1 score of 98.08%, compared with 28.86% for PLC-Defuser and 94.56% for ESBMC-LLB. Its average analysis time was 0.85 seconds per task, compared with 48.35 seconds for PLC-Defuser and 5.52 seconds for ESBMC-LLB.",
+    "title_zh": "PLC-TGV：基于触发引导测试生成和符号验证的PLC逻辑炸弹检测",
+    "abstract_zh": "可编程逻辑控制器(PLC)程序中的逻辑炸弹是一种恶意代码，可在特定条件下激活并破坏物理过程。检测PLC逻辑炸弹面临两个挑战：高效发现隐藏的、长时间延迟的触发器，以及提供充分证据支持检测决策。在本文中，我们提出了PLC-TGV，它将触发器引导的测试生成与符号验证相结合。为解决第一个挑战，PLC-TGV通过从安全要求中的变量向后追踪数据和依赖关系，并使用相关的状态更新来估计触发器可能激活的时间，从而生成多扫描测试用例。为解决第二个挑战，PLC-TGV仅在独立重放确认违规后才发出警报。如果测试未发现确认的违规，PLC-TGV使用符号验证来搜索反例或确定在模型下指定的安全要求是否成立。在998个任务中，PLC-TGV的F1得分为98.08%，而PLC-Defuser为28.86%，ESBMC-LLB为94.56%。其平均分析时间为每任务0.85秒，而PLC-Defuser为48.35秒，ESBMC-LLB为5.52秒。"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "HPIC: A High Performance Instruction Cache for RISC-V manycores",
+    "authors": "Joaquin Borras-Sarsa, Neiel Leyva, Raimon Casanova, Lluc Alvarez",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.26480v1",
+    "source": "arXiv",
+    "abstract": "Today's compute power requirements forced Europe to seek for alternatives like RISC-V to avoid relying on foreign industries. Nevertheless, the only option to equal its industrial competitors capabilities is by manycore configurations. This is where OpenPiton with its up to 64 Ki cores/chip scalability takes the spotlight. Nevertheless, OpenPiton's instruction cache is a simple model that can be optimized. Thus, the objective of this work is to explain the implementation, verification, synthesis and analysis of a newer instruction cache called HPIC. The HPIC keeps the same interfaces and compatibility as its predecessor. This HPIC achieves a geometric mean speedup of 1.06x on extra-large benchmarks after adding a prefetch module. Its logic is redistributed into 4 stages that allows to increase its frequency up to 2.3 GHz in 7nm technology while maintaining a 2-cycle hit latency.",
+    "title_zh": "HPIC：面向RISC-V多核处理器的高性能指令缓存",
+    "abstract_zh": "当今的计算能力需求迫使欧洲寻求RISC-V等替代方案，以避免依赖外国产业。然而，要达到与工业竞争对手同等的能力，唯一的选择是采用多核配置。正是在这一点上，OpenPiton凭借其高达64 Ki核心/芯片的可扩展性脱颖而出。然而，OpenPiton的指令缓存是一个简单模型，可以进行优化。因此，本工作的目标是解释一种名为HPIC的新型指令缓存的实现、验证、综合和分析。HPIC保持了与前身相同的接口和兼容性。在添加预取模块后，HPIC在超大型基准测试中实现了1.06倍的几何平均加速比。其逻辑被重新分配到4个阶段，这使得在7nm技术下可以将频率提高到2.3 GHz，同时保持2周期的命中延迟。"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "authors": "Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao",
+    "publish": "arXiv",
+    "url": "https://arxiv.org/abs/2612.27211v1",
+    "source": "arXiv",
+    "abstract": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
+    "title_zh": "电路板单元测试：为AI硬件设计闭环反馈",
+    "abstract_zh": "AI代理可以设计电路板，但它们没有单元测试来检查自己的编辑。设计规则检查仅涵盖制造商的几何规则，而不包括每个部件数据手册中的限制，因此这些限制的违规情况会在几周后的成品板上显现。我们提出了PCBUnit，一个为电路板提供单元测试的测试框架。我们的关键观察是，测试预言实际上已经写在数据手册和标准中了。该框架为每个部件按物理类别分配一个单元格，代理填写故障模式及其引用的限制，每个模拟读数都带有误差范围。模拟无法确定的内容则转化为安全的测试步骤。代理编写每个模拟，但框架计算误差范围并对读数进行评分，因此代理无法对自己的测试进行评分。在15个开源电路板上，PCBUnit检查的部件数量是裸代理在给定相同模拟器和数据手册情况下的2.8倍，引用了数据手册页面中的每个限制，并从已验证的模拟器中获得了25倍的判断结果。其测试计划将使风险降至0.1%（相比之下为82%），且没有任何可能损坏电路板的步骤。更多详情请访问 https://hopwinslab.com/project/2027-MobiSys-PCBUnit。"
+  },
+  {
+    "date": "2026-12-16",
     "title": "RTLGuard: Intent-Driven RTL Vulnerability Detection via LLMs",
     "authors": "Hao Shen, Mingsong Chen",
     "publish": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
