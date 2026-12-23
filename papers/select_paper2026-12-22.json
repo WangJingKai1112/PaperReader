@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-12-22",
+    "title": "Data-Driven RIS Differential Coverage Gain Optimization Method Based on Grid Weak-Coverage Grading",
+    "authors": "Zixiang Di, Jinjian Qiao, Zhaoxing Li, Bei Li, Tian Xiao, Yuan Tian, Yu Shi, Yan Zhang, Pengfei Li, Pei Wang, Fan Xu",
+    "publish": "2026 International Conference on Ubiquitous Computing and Communications (IUCC)",
+    "url": "https://doi.org/10.1109/iucc73305.2026.11843523",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于网格弱覆盖分级的驱动式RIS差异化覆盖增益优化方法",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "HICPFuzz: A Hybrid-Guided Fuzz Test Case Generation Method for Industrial Control Protocols",
+    "authors": "Yilong Zheng, Zhoucan He, Hongjiang Shuai, Yang Deng, Sisi Chen, Qinghua Huang",
+    "publish": "IEEE Transactions on Industrial Informatics",
+    "url": "https://doi.org/10.1109/tii.2026.3763214",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "HICPFuzz：一种面向工业控制协议的混合引导模糊测试用例生成方法",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "How Strong Are the Reference Testbenches of VerilogEval v2 and RTLLM v2.0? A Mutation-Based Audit",
+    "authors": "Kumarasenthil Muthuvel, Pinakee Prasad Dhal, Rekha Gajendran, Jawaharbabu Jeyaraman, Shanmugapriyaa Damodaran, Debasish Paul",
+    "publish": "2026 IEEE East-West Design &amp; Test Symposium (EWDTS)",
+    "url": "https://doi.org/10.1109/ewdts71574.2026.11845199",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "VerilogEval v2 和 RTLLM v2.0 的参考测试基准有多强？基于变异的审计",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "DROP: Dominance Relationship Optimization for Power-Aware Test Pattern Generation",
+    "authors": "Laesang Jung, Jaehyun Kim, Sangjun Lee, Hanseong Cho, Sungho Kang",
+    "publish": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "url": "https://doi.org/10.1109/tvlsi.2026.3763701",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "DROP：面向功耗感知测试模式生成的支配关系优化",
+    "abstract_zh": "None"
+  }
+]
