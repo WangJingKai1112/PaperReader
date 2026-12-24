@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-23",
+    "title": "Practical Correctness and Equivalence Checking for MLIR",
+    "authors": "Emily Tucker, Louis-Noël Pouchet, Erika Hunhoff, Stephen Neuendorffer, Erwei Wang",
+    "publish": "Proceedings of the 2026 International Conference on Parallel Architectures and Compilation Techniques",
+    "url": "https://doi.org/10.1145/3838684.3846878",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "MLIR的实用正确性和等价性检查",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Simulation of Block Instructions Skip and Replay Fault Models Induced by Buffer Faults in Microcontrollers Using QEMU",
+    "authors": "Vanthanh Khuat, Van-An Tran, Dinh-Son Le",
+    "publish": "2026 10th International Conference on Reliability Engineering (ICRE)",
+    "url": "https://doi.org/10.1109/icre70812.2026.11836078",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用QEMU模拟微控制器中由缓冲故障引起的块指令跳过和重放故障模型",
+    "abstract_zh": "None"
+  }
+]
