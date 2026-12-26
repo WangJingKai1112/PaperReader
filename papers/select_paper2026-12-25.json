@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-25",
+    "title": "Design and Verification of AXI4 Lite to SRAM Memory Controller IP for SoC Integration on FPGA",
+    "authors": "Vinayak Hasure, Rutuj Dandnaik, Shalemu Raju Matta, Chandan Kumar Pandey",
+    "publish": "2026 IEEE International Conference of Electron Devices Society Kolkata Chapter (EDKCON)",
+    "url": "https://doi.org/10.1109/edkcon70011.2026.11840573",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "用于FPGA SoC集成的AXI4 Lite到SRAM存储器控制器IP的设计与验证",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Cycle-Driven Parallel Simulation With Cycle-Boundary Communication for Multicore Microarchitecture Exploration",
+    "authors": "Chengzhen Meng, Hongjun Dai, Meng Du, Ming Gao",
+    "publish": "2026 IEEE 32nd International Conference on Parallel and Distributed Systems (ICPADS)",
+    "url": "https://doi.org/10.1109/icpads70961.2026.00062",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于周期边界通信的周期驱动并行仿真在多核微架构探索中的应用",
+    "abstract_zh": "None"
+  }
+]
