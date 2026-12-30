@@ -1,0 +1,79 @@
+[
+  {
+    "date": "2026-12-29",
+    "title": "GarageWorks: A Shared Testbench Abstraction for RTL Simulation and FPGA Testing",
+    "authors": "Kazutomo Yoshii",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3861072",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "GarageWorks：RTL仿真和FPGA测试的共享测试平台抽象",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "HOIST: A High-Order Interaction Surrogate for Sample-Efficient High-Sigma Yield Estimation in High-Dimensional Circuits",
+    "authors": "Zhongru Xiong, Mingjun Wang, Yanfang Liu, Tsung-Yi Ho, Bei Yu, Binwu Zhu",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848350",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "HOIST：用于高维电路中高效高西格玛产量估计的高阶交互代理",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Generating Simulation-Ready Models By Construction Using Performance-Driven Archetypes",
+    "authors": "Paolo Trunfio",
+    "publish": "2026 Winter Simulation Conference (WSC)",
+    "url": "https://doi.org/10.1109/wsc70548.2026.11857782",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "通过构建基于性能的原型生成仿真就绪模型",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "LEGO: From Reusable Circuit Skills to Agentic Digital Chip Design Flow",
+    "authors": "Jincheng Lou, Ruohan Xu, Yibo Lin",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3860939",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "乐高：从可重用电路技能到智能数字芯片设计流程",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Spec2Plan: An LLM-Powered Framework for Comprehensive Verification Plan Generation",
+    "authors": "Tzu-Wei Tseng, Ting-Wei Chen, Pei-Yun Yen, Yi-Hang Chen, Gung-Yu Pan, Ming-Hui Hsieh, Chung-Yang Ric Huang",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848310",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "Spec2Plan：一个用于全面验证计划生成的LLM驱动框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development",
+    "authors": "Wenji Fang, Yuchao Wu, Jing Wang, Zhiyao Xie",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3860940",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "智能代理AI在智能硬件开发时代与形式验证相结合",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "FormalPCell: Formal DRC Verification of Parameterized Layout Cells via Symbolic Interpretation and SMT Solving",
+    "authors": "Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu",
+    "publish": "Proceedings of the 32nd Asia and South Pacific Design Automation Conference",
+    "url": "https://doi.org/10.1145/3840404.3848325",
+    "source": "ACM",
+    "abstract": "None",
+    "title_zh": "FormalPCell：基于符号解释和SMT求解的参数化布局单元形式化DRC验证",
+    "abstract_zh": "None"
+  }
+]
