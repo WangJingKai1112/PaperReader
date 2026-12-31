@@ -1,0 +1,145 @@
+[
+  {
+    "date": "2026-12-30",
+    "title": "Fidelio: Agentic AI Framework for Synthesizing Microarchitecture-Faithful Datacenter Benchmarks",
+    "authors": "Alan Andrade, Petar Acimovic, Wei Su, Suyash Mahar, Apostolos Kokolis, Abhishek Dhanotia, Jovan Stojkovic",
+    "publish": "2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)",
+    "url": "https://doi.org/10.1109/micro67795.2026.00082",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "Fidelio：用于合成微架构保真度数据中心基准的智能体AI框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Large Language Model Benchmarks for RTL Generation: An Overview",
+    "authors": "Sriram Ranga, Anupam Chattopadhyay",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00317",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "RTL生成的大语言模型基准：概述",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Knowledge-Maturity Coevolution: A Coupled Evidence Model for Selecting Simulation and Test Activities in Constrained Engineering Development_supp1-3768719.pdf",
+    "authors": "PEDRO KUKULKA DE ALBUQUERQUE",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/access.2026.3768719/mm1",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "知识-成熟度协同演化：约束工程开发中选择仿真和测试活动的耦合证据模型_supp1-3768719.pdf",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "BHARAT-TPM: High-Performance Hardware Random Number Generator with Built-in Health Tests for RISC-V TPM",
+    "authors": "Soumya G Hosmani, Raja Sekar K, Aneesh Raveendran, Vivian Desalphine, Hari Babu P, S D Sudarsan",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00048",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "BHARAT-TPM：一种带内置健康测试的高性能硬件随机数生成器，适用于RISC-V TPM",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "ITHICA: Intra-Thread Instruction Checking Approach for Defect-Induced Silent Data Corruptions",
+    "authors": "Ioanna Vavelidou, Subho Sankar Banerjee, Eric Xue Liu, Mike Fuller, Subhasish Mitra, Caroline Trippel",
+    "publish": "2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)",
+    "url": "https://doi.org/10.1109/micro67795.2026.00120",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "ITHICA：针对缺陷引起的静默数据损坏的线程内指令检查方法",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback",
+    "authors": "Vikash Kumar",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00087",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于闭环编译器反馈的LLM驱动UVM测试台合成的智能Python框架",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Design for Polynomial Formal Verification: How Design Choices Impact Formal Verification",
+    "authors": "Luca Müller, Martha Schnieber, Rolf Drechsler",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00312",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "多项式形式化验证设计：设计选择如何影响形式化验证",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Benchmarking LLMs on Reverse Engineering RTL from Obfuscated Netlists",
+    "authors": "Sanjoy Dev, Israt Jahan Bushra, Bhaskar Gaur",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00323",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基准测试：在混淆网表中反向工程RTL的LLM评估",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "LLM Assisted Verification Assertion Generation: Challenges and Future Directions",
+    "authors": "Bhabesh Mali, Chandan Karfa",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00321",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LLM辅助验证断言生成：挑战与未来方向",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "ARMOR: Accelerating RTL Simulation by Mitigating the Front-End Bottleneck Using Node Compression",
+    "authors": "Jiaping Tang, Jianan Mu, Zhiteng Chao, Jingzhong Wen, Jing Ye, Huawei Li",
+    "publish": "2026 59th IEEE/ACM International Symposium on Microarchitecture (MICRO)",
+    "url": "https://doi.org/10.1109/micro67795.2026.00168",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "ARMOR：通过节点压缩缓解前端瓶颈以加速RTL仿真",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Knowledge-Maturity Coevolution: A Coupled Evidence Model for Selecting Simulation and Test Activities in Constrained Engineering Development_supp2-3768719.pdf",
+    "authors": "PEDRO KUKULKA DE ALBUQUERQUE",
+    "publish": "N/A",
+    "url": "https://doi.org/10.1109/access.2026.3768719/mm4",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "知识-成熟度协同演化：约束工程开发中选择仿真和测试活动的耦合证据模型_supp2-3768719.pdf",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "FPGA-Centric Architecture Design and Automation of Optimized Non-Restoring Array Dividers with Testability Support through Minimum Overhead",
+    "authors": "Mushini Akshaya, Ayan Palchaudhuri",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00216",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于FPGA的架构设计与自动化：支持测试性的优化非恢复阵列除法器，最小开销实现",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "An Explainable Multi-Stage RTL Hardware Trojan Detection Framework Using Structural, Semantic, and Risk-Aware Analysis",
+    "authors": "Bharat Patidar, Pradeep Kumar Mohanty, Ayas Kanta Swain, Kamalakanta Mahapatra",
+    "publish": "2026 IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+    "url": "https://doi.org/10.1109/isvlsi69504.2026.00240",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种基于结构、语义和风险感知分析的可解释多阶段RTL硬件木马检测框架",
+    "abstract_zh": "None"
+  }
+]
