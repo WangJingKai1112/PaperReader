@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-31",
+    "title": "Multi-Objective Fuzzing Driven by Boundary-Aware Selection and Critical Neuron Analysis",
+    "authors": "Huanze Meng, Weihua Liao, Jing Pei, Qunhui Shen, Yanmin Liu, Yaru Cai",
+    "publish": "2026 11th International Conference on Communication, Image and Signal Processing (CCISP)",
+    "url": "https://doi.org/10.1109/ccisp71809.2026.11851282",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于边界感知选择和关键神经元分析的多目标模糊测试驱动",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "An Ai-Assisted Framework for Scalable Regression Failure Analysis in Eda Verification",
+    "authors": "Venkata Ranganatha Abhiram Ramakuru, Dheeraj Kumar Sharma",
+    "publish": "2026 International Conference on Computer, Electronics, Electrical Engineering &amp; their Applications (IC2E3)",
+    "url": "https://doi.org/10.1109/ic2e370163.2026.11853692",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "一种用于EDA验证中可扩展回归故障分析的AI辅助框架",
+    "abstract_zh": "None"
+  }
+]
