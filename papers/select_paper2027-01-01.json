@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2027-1-1",
+    "title": "LLM-Guided Initialization for Low-Budget Bayesian Optimization of FFT Hardware Designs",
+    "authors": "Nayoung Jung, Woo-Seok Choi",
+    "publish": "2026 23rd International SoC Design Conference (ISOCC)",
+    "url": "https://doi.org/10.1109/isocc70924.2026.11848505",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "LLM引导的低预算FFT硬件设计贝叶斯优化初始化",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "Delay Fault Testing of TSVs in 3D ICs Using Segmented Delay Line in Boundary Scan with Embedded TDC",
+    "authors": "Kota Yamane, Hiroyuki Yotsuyanagi, Masaki Hashizume, Senling Wang, Yoshinobu Higami, Hiroshi Kai, Hiroshi Takahashi, Tianming Ni, Xiaoquing Wen",
+    "publish": "2026 41st International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)",
+    "url": "https://doi.org/10.1109/itc-cscc202669998.2026.11861133",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于边界扫描中分段延迟线和嵌入式TDC的3D集成电路中TSV延迟故障测试",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "High-speed Address Generator Utilizing Ring-based Architecture for Memory Testing",
+    "authors": "Duyeon Won, Juyong Lee, Seung Ho Shin, Gyeonggyu Park, Sungho Kang",
+    "publish": "2026 23rd International SoC Design Conference (ISOCC)",
+    "url": "https://doi.org/10.1109/isocc70924.2026.11848192",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "基于环形架构的高速地址生成器用于内存测试",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "AFL-MLPACO: Lightweight Learning-Guided Grey-Box Fuzzing with Sequential Synergistic Mutation Scheduling",
+    "authors": "Xinyu Xia, Zhouguo Chen, Ruidong Chen, Junqing Gou, Dajiang Chen",
+    "publish": "IEEE Internet of Things Journal",
+    "url": "https://doi.org/10.1109/jiot.2026.3770267",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "AFL-MLPACO：基于轻量级学习引导的灰盒模糊测试，采用顺序协同变异调度",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "Towards Reliable and Secure RISC-V Systems: Survey of Testability and Security Mechanisms",
+    "authors": "Mahreen Khan, Maria Mushtaq, Ludovic Apvrille",
+    "publish": "2026 IEEE European Conference on Reliability, Availability, Maintainability, and Safety (R.A.M.S. Europe)",
+    "url": "https://doi.org/10.1109/r.a.m.s.europe69591.2026.11858089",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "面向可靠安全的RISC-V系统：可测试性与安全机制综述",
+    "abstract_zh": "None"
+  },
+  {
+    "date": "2027-1-1",
+    "title": "Detecting Stale-Data Write Suppression in an SRAM Using ML on Simulation Collaterals",
+    "authors": "Surajit Bhattacherjee, Dipankar Pal",
+    "publish": "2026 23rd International SoC Design Conference (ISOCC)",
+    "url": "https://doi.org/10.1109/isocc70924.2026.11848304",
+    "source": "IEEE",
+    "abstract": "",
+    "title_zh": "使用仿真数据通过机器学习检测SRAM中的陈旧数据写入抑制",
+    "abstract_zh": "None"
+  }
+]
